@@ -1,0 +1,307 @@
+/* PALETA DE COLORES Y FUENTES */
+:root {
+    /* Tonalidades Rosadas */
+    --color-pink-primary: #FFB3C1; /* Rosa Principal (Encabezado) */
+    --color-pink-light: #FCEEF0; /* Rosa Muy Claro (Fondo) */
+    --color-pink-accent: #E06C9F; /* Rosa Fuerte/Fucsia (Acentos) */
+    --color-pink-dark: #A5005A; /* Rosa Oscuro/Vino (Texto principal/Hover) */
+    
+    /* Complementos */
+    --color-text-dark: #333;
+    --color-text-light: #fff;
+    
+    /* Fuentes */
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+    --max-width-content: 1000px;
+}
+
+body {
+    background-color: var(--color-pink-light);
+    color: var(--color-text-dark);
+    font-family: var(--font-body);
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* --------------------------------------------------
+// 1. CABECERA
+// --------------------------------------------------*/
+
+.rose-header {
+    background-color: var(--color-pink-primary);
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--color-text-light);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.rose-header h1 {
+    font-family: var(--font-title);
+    font-size: 3.5em;
+    margin: 10px 0 5px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.school-motto {
+    font-family: var(--font-body);
+    font-size: 1.2em;
+    letter-spacing: 5px;
+    margin: 0;
+    color: var(--color-pink-dark);
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 300;
+}
+
+/* --------------------------------------------------
+// 2. NAVEGACIÓN (Menú Desplegable)
+// --------------------------------------------------*/
+
+.rose-nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-text-light);
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Base del Dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: var(--color-pink-accent);
+    color: white;
+    padding: 12px 20px;
+    font-size: 1em;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.dropbtn:hover {
+    background-color: var(--color-pink-dark);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--color-text-light);
+    min-width: 180px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-top: 3px solid var(--color-pink-accent);
+}
+
+.dropdown-content a {
+    color: var(--color-text-dark);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: var(--color-pink-light);
+    color: var(--color-pink-dark);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Ocultar menú desktop por defecto en móviles y viceversa */
+.nav-link-desktop {
+    display: none;
+    color: var(--color-pink-dark);
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-weight: 700;
+    transition: color 0.3s, border-bottom 0.3s;
+    border-bottom: 3px solid transparent;
+}
+.nav-link-desktop:hover {
+    border-bottom: 3px solid var(--color-pink-accent);
+    color: var(--color-pink-accent);
+}
+
+/* --------------------------------------------------
+// 3. CONTENIDO PRINCIPAL Y SECCIONES
+// --------------------------------------------------*/
+
+.main-rose-container {
+    max-width: var(--max-width-content);
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.rose-panel {
+    background-color: var(--color-text-light);
+    padding: 35px 40px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    border-left: 8px solid var(--color-pink-primary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-family: var(--font-title);
+    font-size: 2.5em;
+    color: var(--color-pink-dark);
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--color-pink-light);
+    padding-bottom: 10px;
+}
+
+/* Misión y Visión Grid */
+.vision-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.vision-card {
+    padding: 20px;
+    border: 1px dashed var(--color-pink-accent);
+    border-radius: 8px;
+    background-color: var(--color-pink-light);
+}
+
+.vision-card h3 {
+    color: var(--color-pink-accent);
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+/* Bachilleratos */
+.highlight {
+    color: var(--color-pink-accent);
+    font-weight: 700;
+}
+
+.bachilleratos-list-rose {
+    list-style: none;
+    padding-left: 0;
+}
+
+.bachilleratos-list-rose li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.bachilleratos-list-rose li::before {
+    content: '★';
+    color: var(--color-pink-accent);
+    font-size: 1.2em;
+    position: absolute;
+    left: 0;
+}
+
+
+/* --------------------------------------------------
+// 4. CARRUSEL BÁSICO (SIN ZOOM)
+// --------------------------------------------------*/
+
+.basic-carousel {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(255, 179, 193, 0.8);
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+    width: 100%;
+    height: 400px; /* Altura Fija */
+}
+
+.carousel-img {
+    min-width: 100%;
+    width: 100%;
+    height: 100%;
+    /* CLAVE: Muestra la imagen completa sin zoom (recorte) */
+    object-fit: contain; 
+    display: block;
+    background-color: var(--color-text-dark); /* Fondo negro para que la imagen se vea bien */
+}
+
+.carousel-controls {
+    text-align: center;
+    padding: 15px 0 0;
+}
+
+.carousel-controls button {
+    background-color: var(--color-pink-accent);
+    color: var(--color-text-light);
+    border: none;
+    padding: 10px 18px;
+    margin: 0 10px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.carousel-controls button:hover {
+    background-color: var(--color-pink-dark);
+}
+
+/* --------------------------------------------------
+// 5. FOOTER Y RESPONSIVE
+// --------------------------------------------------*/
+
+.rose-footer {
+    background-color: var(--color-pink-dark);
+    color: var(--color-text-light);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 1em;
+}
+
+@media (min-width: 768px) {
+    /* Ocultar el dropdown en pantallas grandes */
+    .dropdown {
+        display: none;
+    }
+    /* Mostrar enlaces de desktop */
+    .nav-link-desktop {
+        display: inline-block;
+    }
+}
+
+@media (max-width: 767px) {
+    /* Ocultar enlaces de desktop en pantallas pequeñas */
+    .nav-link-desktop {
+        display: none;
+    }
+    .vision-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .rose-header h1 {
+        font-size: 2.5em;
+    }
+    .section-title {
+        font-size: 2em;
+    }
+}
